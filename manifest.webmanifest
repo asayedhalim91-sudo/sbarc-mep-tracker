@@ -1,5 +1,5 @@
 {
- "name": "SBARC MEP Tracker",
+ "name": "SBARC MEP",
  "short_name": "SBARC MEP",
  "description": "Daily MEP & AC progress tracker for SBARC villas",
  "start_url": "./",

@@ -1,4 +1,4 @@
-# SBARC MEP & AC Progress Tracker
+# SBARC MEP
 
 Daily MEP progress tracker for SBARC villas (clusters 05-01, 05-07, 05-08, 05-04).
 It runs on GitHub Pages, works on PC and phone, and can be installed as an app.
